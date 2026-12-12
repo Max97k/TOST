@@ -1,8 +1,8 @@
-ollama
-pyinstaller
-rapidocr_onnxruntime
-Pillow
-pyperclip
-keyboard
-win11toast; sys_platform == 'win32'
-pystray
+ollama==0.6.5
+pyinstaller==6.22.3
+rapidocr_onnxruntime==1.4.4
+Pillow==13.0.0
+pyperclip==1.11.0
+keyboard==0.13.5
+win11toast==0.36.3; sys_platform == 'win32'
+pystray==0.19.5

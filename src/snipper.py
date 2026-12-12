@@ -1,3 +1,6 @@
+# Copyright 2026 Max97k
+# SPDX-License-Identifier: MIT
+
 import tkinter as tk
 from PIL import ImageGrab
 import sys

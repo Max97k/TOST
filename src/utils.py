@@ -1,3 +1,6 @@
+# Copyright 2026 Max97k
+# SPDX-License-Identifier: MIT
+
 import os
 import sys
 import subprocess
