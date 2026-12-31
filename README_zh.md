@@ -3,7 +3,7 @@
 # TOST (Translategemma) - 離線桌面螢幕翻譯神器
 
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![授權：All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-red.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/作業系統-Windows%20%7C%20Linux-0078D6?logo=windows&logoColor=white)](https://github.com/Max97k/TOST)
 [![AI Engine](https://img.shields.io/badge/模型核心-Google%20Gemma%20(Ollama)-4285F4?logo=google&logoColor=white)](https://ai.google.dev/gemma)
 [![OCR Engine](https://img.shields.io/badge/OCR%20引擎-RapidOCR%20(ONNX)-green)](https://github.com/RapidAI/RapidOCR)
@@ -76,7 +76,7 @@ TOST/
 ├── AGENTS.md                 # AI 代理協作規範手冊
 ├── build.bat                 # Windows PyInstaller 一鍵打包腳本
 ├── build.sh                  # Linux PyInstaller 一鍵打包腳本
-├── LICENSE                   # MIT 開源授權條款
+├── LICENSE                   # All Rights Reserved 授權條款
 ├── NOTICE                    # Google Gemma 規範遵循告示
 ├── README.md                 # 英文說明文件
 ├── README_zh.md              # 繁體中文說明文件
@@ -203,7 +203,7 @@ python3 src/app.py
 ## 商標宣告與授權條款
 
 ### 程式碼授權
-本專案原始碼採用 **[MIT License](LICENSE)** 開源授權。
+Copyright (c) 2026 Max97k. 保留所有權利 (**[All Rights Reserved](LICENSE)**)。
 
 ### 商標與模型規範遵循
 - **Google®** 與 **Gemma™** 為 Google LLC 之商標。

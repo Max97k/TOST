@@ -14,9 +14,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Check SPDX headers & Python syntax
+      - name: Check copyright headers & Python syntax
         run: |
-          python -c "import pathlib, py_compile, sys; files=list(pathlib.Path('src').glob('*.py')); assert files; [py_compile.compile(str(f), doraise=True) for f in files]; bad=[str(f) for f in files if 'SPDX-License-Identifier: MIT' not in f.read_text(encoding='utf-8')]; assert not bad, bad"
+          python -c "import pathlib, py_compile, sys; files=list(pathlib.Path('src').glob('*.py')); assert files; [py_compile.compile(str(f), doraise=True) for f in files]; bad=[str(f) for f in files if 'All rights reserved.' not in f.read_text(encoding='utf-8')]; assert not bad, bad"
       - name: Check pinned requirements
         run: |
           python -c "import pathlib; lines=[l.strip() for l in pathlib.Path('requirements.txt').read_text(encoding='utf-8').splitlines() if l.strip() and not l.strip().startswith('#')]; bad=[l for l in lines if '==' not in l]; assert not bad, bad"

@@ -3,7 +3,7 @@ English | [繁體中文](README_zh.md)
 # TOST (Translategemma) - Offline Screen Translator
 
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-red.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-0078D6?logo=windows&logoColor=white)](https://github.com/Max97k/TOST)
 [![AI Engine](https://img.shields.io/badge/Model-Google%20Gemma%20(Ollama)-4285F4?logo=google&logoColor=white)](https://ai.google.dev/gemma)
 [![OCR Engine](https://img.shields.io/badge/OCR-RapidOCR%20(ONNX)-green)](https://github.com/RapidAI/RapidOCR)
@@ -76,7 +76,7 @@ TOST/
 ├── AGENTS.md                 # Agentic workflow instructions
 ├── build.bat                 # PyInstaller one-file compilation script for Windows
 ├── build.sh                  # PyInstaller compilation script for Linux
-├── LICENSE                   # Open-source MIT License
+├── LICENSE                   # All Rights Reserved License
 ├── NOTICE                    # Mandatory Google Gemma terms notice
 ├── README.md                 # English documentation
 ├── README_zh.md              # Traditional Chinese documentation
@@ -203,7 +203,7 @@ To package the application into a standalone executable binary using PyInstaller
 ## Trademarks & License Notices
 
 ### Source Code License
-This project is open-source software licensed under the **[MIT License](LICENSE)**.
+Copyright (c) 2026 Max97k. **[All Rights Reserved](LICENSE)**.
 
 ### Model Terms & Trademarks
 - **Google®** and **Gemma™** are trademarks of Google LLC.
